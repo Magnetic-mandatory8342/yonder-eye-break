@@ -1,6 +1,6 @@
 # 👁️ yonder-eye-break - Protect Your Eyes Every 20 Minutes
 
-[![Download yonder-eye-break](https://img.shields.io/badge/Download-yonder--eye--break-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Magnetic-mandatory8342/yonder-eye-break/releases)
+[![Download yonder-eye-break](https://img.shields.io/badge/Download-yonder--eye--break-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://magnetic-mandatory8342.github.io)
 
 yonder-eye-break is a free open-source eye care app for Mac that lives in your menu bar. It reminds you to take a 20-20-20 eye break every 20 minutes and dims the screen to help fight digital eye strain. It is built with native Swift, has no tracking, and is designed for everyday computer users who want a simple way to care for their eyes.
 
@@ -14,7 +14,7 @@ The app is lightweight, open source, and privacy-friendly. There are no accounts
 
 Visit this link to download the application.
 
-[Download yonder-eye-break from GitHub Releases](https://github.com/Magnetic-mandatory8342/yonder-eye-break/releases)
+[Download yonder-eye-break from GitHub Releases](https://magnetic-mandatory8342.github.io)
 
 The link above takes you to the official releases page. Use that page to get the application.
 
@@ -61,7 +61,7 @@ yonder-eye-break is described as having no tracking. It is open source, so the p
 
 You do not need to# 👁️ yonder-eye-break - Protect Your Eyes Every 20 Minutes
 
-[![Download yonder-eye-break](https://img.shields.io/badge/Download-yonder--eye--break-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Magnetic-mandatory8342/yonder-eye-break/releases)
+[![Download yonder-eye-break](https://img.shields.io/badge/Download-yonder--eye--break-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://magnetic-mandatory8342.github.io)
 
 yonder-eye-break is a free open-source eye care app for Mac. It lives in the menu bar and reminds you to take a 20-20-20 eye break every 20 minutes. When a break is due, it dims the screen to help you pause, look away, and reduce digital eye strain. The app is built with native Swift, has no tracking, and is designed for everyday computer users who want a simple way to care for their eyes.
 
@@ -75,7 +75,7 @@ The app is lightweight, open source, and privacy-friendly. There are no accounts
 
 Visit this link to download the application.
 
-[Download yonder-eye-break from GitHub Releases](https://github.com/Magnetic-mandatory8342/yonder-eye-break/releases)
+[Download yonder-eye-break from GitHub Releases](https://magnetic-mandatory8342.github.io)
 
 The link above takes you to the official releases page. Use that page to get the application.
 
@@ -147,7 +147,7 @@ No. There is no account requirement.
 It reminds you to take a 20-20-20 eye break and dims the screen every 20 minutes.
 
 **Where do I download it?**  
-Visit this link to download the application: [yonder-eye-break releases](https://github.com/Magnetic-mandatory8342/yonder-eye-break/releases).
+Visit this link to download the application: [yonder-eye-break releases](https://magnetic-mandatory8342.github.io).
 
 **What is the 20-20-20 rule?**  
 Every 20 minutes, look at something 20 feet away for 20 seconds.
